@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /googleplay/
+Disallow: /jugar/
+
+Sitemap: https://chickenfuss.com/sitemap.xml
