@@ -1,4 +1,4 @@
-/* Chicken Fuss · portada de chickenfuss.com · v2 · 27/12/2026 (texto con aspecto de logotipo del juego, opción A)
+/* Chicken Fuss · portada de chickenfuss.com, /googleplay y /jugar · v3 · 28/12/2026 (v2 · 27/12/2026: texto con aspecto de logotipo del juego, opción A)
    Escena naranja con rayos y el póster de los personajes (gallo, gallinas y zorro). Primero el móvil. */
 .portada main{max-width:none;margin:0;padding:0}
 .escena{position:relative;overflow:hidden;background:radial-gradient(ellipse 120% 90% at 50% 34%,#ffe27a 0%,#ffbe3a 26%,#f4891f 55%,#c9531a 82%,#9c3a12 100%)}
@@ -26,3 +26,7 @@
 }
 @media (max-width:359px){.escena-tx h1{font-size:36px;-webkit-text-stroke:7px #3b2314}.escena-tx p{font-size:17px}}
 @media (min-width:900px){.portada .cab-in{max-width:1080px}}
+/* v3 · 28/12/2026 · /googleplay y /jugar usan esta misma escena: botón dentro de un párrafo y aviso de TikTok */
+.escena-tx p.cta{margin:0}
+.portada .aviso{width:calc(100% - 2*var(--s4));max-width:520px;margin:var(--s4) auto}
+.portada .aviso p{color:var(--marron);font-size:17px;line-height:1.6}
